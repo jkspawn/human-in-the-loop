@@ -1,0 +1,7 @@
+.env
+checkpoints.sqlite
+__pycache__/
+*.pyc
+.DS_Store
+checkpoints.sqlite-shm
+checkpoints.sqlite-wal
